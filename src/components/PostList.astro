@@ -1,0 +1,62 @@
+---
+import { formatDate, type ResolvedPost } from "@/lib/content";
+import { messages, type Locale } from "@/lib/i18n";
+
+interface Props {
+  posts: ResolvedPost[];
+  locale: Locale;
+}
+
+const { posts, locale } = Astro.props;
+const getPostBodyTeaser = (post: ResolvedPost) => {
+  return post.entry.body
+    ?.replace(/[#*`_~]/g, "")
+    .replace(/\[([^\]]+)\]\([^\)]+\)/g, "$1")
+    .slice(0, 200)
+    .concat("...")
+    .trim();
+};
+---
+
+{
+  posts.length === 0 ? (
+    <p class="text-(--muted)">{messages[locale].noPosts}</p>
+  ) : (
+    <ul class="m-0 list-none p-0">
+      {posts.map((post) => (
+        <li class="border-b border-(--border) py-4">
+          <article>
+            <h2 class="text-xl font-semibold leading-tight">
+              <a class="text-(--text) hover:underline" href={post.permalink}>
+                {post.entry.data.draft ? "[DRAFT]" : ""} {post.entry.data.title}
+              </a>
+            </h2>
+            <p class="mt-1 text-sm text-(--muted)">
+              <time datetime={post.entry.data.date.toISOString()}>
+                {formatDate(post.entry.data.date, locale)}
+              </time>
+              <span aria-hidden="true"> · </span>
+              <span>
+                {post.readTimeMinutes} {messages[locale].readTime}
+              </span>
+            </p>
+            <p class="mt-2 text-sm text-(--muted)" aria-hidden="true">
+              {getPostBodyTeaser(post)}
+            </p>
+
+            {post.entry.data.description && (
+              <p class="mt-2">{post.entry.data.description}</p>
+            )}
+            {post.entry.data.tags?.length ? (
+              <ul class="mt-2 flex list-none gap-2 p-0 text-sm text-(--muted)">
+                {post.entry.data.tags.map((tag) => (
+                  <li>#{tag}</li>
+                ))}
+              </ul>
+            ) : null}
+          </article>
+        </li>
+      ))}
+    </ul>
+  )
+}

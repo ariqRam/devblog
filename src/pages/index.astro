@@ -1,0 +1,10 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import HomeWithPosts from '@/components/HomeWithPosts.astro';
+
+const locale = 'en';
+const languageLinks = { en: '/', ja: '/ja/', id: '/id/' };
+---
+<BaseLayout title="Home" locale={locale} languageLinks={languageLinks}>
+  <HomeWithPosts locale={locale} fallbackIntro="Welcome to Ariq's blog." />
+</BaseLayout>

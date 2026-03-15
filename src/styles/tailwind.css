@@ -1,0 +1,45 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+@custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));
+
+:root {
+  color-scheme: light dark;
+  --bg: #f6f6f2;
+  --surface: #ffffff;
+  --text: #1b1f24;
+  --muted: #55606f;
+  --link: #0a66c2;
+  --border: #d7dde5;
+}
+
+:root[data-theme='dark'] {
+  --bg: #101419;
+  --surface: #171d24;
+  --text: #e6edf3;
+  --muted: #9aa8b8;
+  --link: #7fc2ff;
+  --border: #2c3642;
+}
+
+@layer base {
+  * {
+    @apply box-border;
+  }
+
+  html,
+  body {
+    @apply m-0 p-0;
+  }
+
+  a {
+    color: var(--link);
+  }
+
+  img {
+    @apply h-auto max-w-full;
+  }
+
+  .heading-anchor {
+    @apply ml-2 no-underline opacity-70;
+  }
+}

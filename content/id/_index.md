@@ -1,0 +1,3 @@
+Namaku Ariq. 
+
+Aku suka mempelajari bahasa, dan teknologi permodelan bahasa. Kalau kamu tertarik, baca [The Unfolding of Language](https://www.goodreads.com/book/show/262579.The_Unfolding_of_Language) untuk tinjauan mengenai sejarah bahasa, dan [Speech and Language Processing](https://web.stanford.edu/~jurafsky/slp3/) untuk tinjauan teknis tentang permodelan bahasa. Untuk saat ini, kedua buku ini hanya dapat diakses dalam bahasa Inggris.

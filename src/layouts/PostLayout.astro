@@ -1,0 +1,40 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { formatDate, type ResolvedPost } from '@/lib/content';
+import { messages } from '@/lib/i18n';
+import { render } from 'astro:content';
+
+interface Props {
+  post: ResolvedPost;
+}
+
+const { post } = Astro.props;
+const { Content } = await render(post.entry);
+const locale = post.lang;
+const languageLinks = {
+  en: '/posts/',
+  ja: '/ja/posts/',
+  id: '/id/posts/'
+};
+languageLinks[locale] = post.permalink;
+---
+<BaseLayout
+  title={post.entry.data.title}
+  description={post.entry.data.description}
+  locale={locale}
+  languageLinks={languageLinks}
+>
+  <article class="min-w-0">
+    <header>
+      <h1 class="text-3xl font-bold tracking-tight">{post.entry.data.title}</h1>
+      <p class="mt-2 text-sm text-(--muted)">
+        <time datetime={post.entry.data.date.toISOString()}>{formatDate(post.entry.data.date, locale)}</time>
+        <span aria-hidden="true"> · </span>
+        <span>{post.readTimeMinutes} {messages[locale].readTime}</span>
+      </p>
+    </header>
+    <div class="prose prose-slate mt-6 max-w-none dark:prose-invert prose-a:text-(--link) prose-pre:overflow-x-auto prose-pre:rounded-lg prose-table:my-6 prose-table:w-full prose-table:border-collapse prose-table:text-sm prose-table:block prose-table:overflow-x-auto prose-th:border prose-th:border-(--border) prose-th:bg-[color-mix(in_srgb,var(--surface)_65%,var(--bg))] prose-th:px-3 prose-th:py-2 prose-th:text-left prose-th:font-semibold prose-td:border prose-td:border-(--border) prose-td:px-3 prose-td:py-2 prose-td:align-top prose-tr:even:bg-[color-mix(in_srgb,var(--surface)_82%,var(--bg))] prose-figcaption:text-(--muted)">
+      <Content />
+    </div>
+  </article>
+</BaseLayout>

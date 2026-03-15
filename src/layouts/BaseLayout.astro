@@ -1,0 +1,97 @@
+---
+import 'katex/dist/katex.min.css';
+import '@/styles/tailwind.css';
+import LanguageSwitcher from '@/components/LanguageSwitcher.astro';
+import { localizePath, messages, type Locale } from '@/lib/i18n';
+
+interface Props {
+  title: string;
+  description?: string;
+  locale: Locale;
+  languageLinks?: Partial<Record<Locale, string>>;
+}
+
+const { title, description, locale, languageLinks } = Astro.props;
+const siteTitle = messages[locale].siteTitle;
+const pageTitle = `${title} | ${siteTitle}`;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+const resolvedLanguageLinks: Record<Locale, string> = {
+  en: '/',
+  ja: '/ja/',
+  id: '/id/',
+  ...languageLinks
+};
+---
+<!doctype html>
+<html lang={locale}>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={description ?? siteTitle} />
+    <link rel="canonical" href={canonical.toString()} />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={description ?? siteTitle} />
+    <meta property="og:url" content={canonical.toString()} />
+    <meta property="og:site_name" content={siteTitle} />
+    <meta name="twitter:card" content="summary" />
+    <script is:inline>
+      (() => {
+        const storageKey = 'theme';
+        const root = document.documentElement;
+        const saved = localStorage.getItem(storageKey);
+        if (saved === 'light' || saved === 'dark') {
+          root.dataset.theme = saved;
+        } else {
+          root.dataset.theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+      })();
+    </script>
+  </head>
+  <body class="min-h-dvh bg-[radial-gradient(circle_at_top,var(--surface),var(--bg))] font-sans leading-7 text-[var(--text)] antialiased">
+    <div class="flex min-h-dvh flex-col">
+      <a
+        class="sr-only fixed left-2 top-2 z-50 rounded-md border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 focus:not-sr-only dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100"
+        href="#main"
+      >
+        Skip to content
+      </a>
+      <header class="sticky top-0 z-40 border-b border-[var(--border)] bg-[color-mix(in_srgb,var(--surface)_90%,transparent)] backdrop-blur">
+        <div class="mx-auto flex w-full max-w-[860px] items-center justify-between gap-4 px-4 py-3">
+          <a class="text-base font-bold text-[var(--text)] no-underline" href={localizePath(locale, '/')}>{siteTitle}</a>
+          <LanguageSwitcher currentLocale={locale} links={resolvedLanguageLinks} />
+          <button
+            type="button"
+            class="cursor-pointer rounded-md border border-[var(--border)] bg-[var(--surface)] px-2 py-1 text-sm text-[var(--text)] transition hover:opacity-90"
+            id="theme-toggle"
+            aria-label={messages[locale].themeToggle}
+          >
+            ◐
+          </button>
+        </div>
+      </header>
+      <main id="main" class="mx-auto w-full max-w-[860px] flex-1 px-4 pb-12 pt-5">
+        <slot />
+      </main>
+      <footer class="border-t border-[var(--border)] px-4 py-4 text-center text-sm text-[var(--muted)]">
+        <p>© {new Date().getFullYear()} Ariq Ramdhany</p>
+      </footer>
+    </div>
+    <script is:inline>
+      (() => {
+        const storageKey = 'theme';
+        const button = document.getElementById('theme-toggle');
+        const root = document.documentElement;
+        if (!button) return;
+
+        button.addEventListener('click', () => {
+          const current = root.dataset.theme === 'dark' ? 'dark' : 'light';
+          const next = current === 'dark' ? 'light' : 'dark';
+          root.dataset.theme = next;
+          localStorage.setItem(storageKey, next);
+        });
+      })();
+    </script>
+  </body>
+</html>

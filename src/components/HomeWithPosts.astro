@@ -1,0 +1,23 @@
+---
+import PostList from '@/components/PostList.astro';
+import { getHomePage, getPosts } from '@/lib/content';
+import { messages, type Locale } from '@/lib/i18n';
+import { render } from 'astro:content';
+
+interface Props {
+  locale: Locale;
+  fallbackIntro: string;
+}
+
+const { locale, fallbackIntro } = Astro.props;
+const home = await getHomePage(locale);
+const rendered = home ? await render(home) : null;
+const posts = await getPosts(locale);
+---
+<section class="prose prose-slate max-w-none dark:prose-invert prose-a:text-(--link)">
+  {rendered ? <rendered.Content /> : <p>{fallbackIntro}</p>}
+</section>
+<section class="mt-8">
+  <h2 class="mb-2 text-2xl font-semibold tracking-tight">{messages[locale].posts}</h2>
+  <PostList posts={posts} locale={locale} />
+</section>

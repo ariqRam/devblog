@@ -1,0 +1,17 @@
+---
+title: Pitch Accent in Japanese
+date: 2026-03-05
+draft: true
+---
+There are several arguments to be added to the hypothesis I wrote about [homophones](https://blog.ariq.dev/posts/homophones/). One that might be obvious to some is the presence of pitch accent in Japanese. When writing that article, I disregarded pitch accent, and decided that all *kōsei* and *sei* sounds are the same. This is in contrast to how I treated Chinese pinyin, which comes with its tones. This article will provide an overview on the role Japanese pitch accent plays in its verbal communication.
+## References
+Several papers will be highlighted, and most of the papers highlight the difference between Japanese pitch accent and Chinese tones, with the latter being known to be crucial, and is a necessary factor in learning the language. The paper that will base this article is Tamaoka et al. (2013)[^1], that extends the findings of other studies, including Shibata & Shibata (1990)[^2].
+## Constraints
+First, let us lay out some key concepts used in this article. Homophones are words that sound the same, that may carry variations of meanings. This inherently means that Chinese monosyllabic *ma* has five different variations : *ma*, *mā*, *má*, *mǎ*, and *mà*. None of these are considered homophones, as they *carry different tones*. However, in Shibata & Shibata (1990)[^2], the authors use the term homophones (同音語) to mean segmental homophones. Segmental homophones include words that share the same consonants and vowels, ignoring the pitch. Under this definition, the five tonal variations of the monosyllabic ma in Chinese would be considered homophones (more accurately, segmental homophones), as they share the same segmental features (the consonant m and vowel a). In this article, 'homophones' mean segmental homophones, unless I specifically mention otherwise. This concept will be familiar to English speakers, as English is not a tonal language.
+## The Japanese Homophones
+Without accounting tones and pitch accents, Shibata & Shibata (1990) found that the Chinese language consists of 71% homophones, while Japanese consists of 14% homophones. However, Japanese homophonic pairs usually contain words of vastly different frequency. In most cases, *ame* is understood as 'rain' by default, while the specific meaning of hashi—whether bridge (橋) or chopsticks (箸)—is easily discerned through context. Japanese speakers often use [circumlocution](https://en.wikipedia.org/wiki/Circumlocution) to address phonetic ambiguity. Take the term *kougai* (光害), light pollution, for instance. Given that it shares pronunciation with over a dozen entries on [JMDict](https://www.edrdg.org/jmdict/j_jmdict.html), including words like *suburb*, *off-campus*, *hairpin*, and other semantically unrelated terms. Japanese speakers often bypass this phonetic ambiguity by using a longer but more descriptive terms. In a conversation about light pollution,  a longer term, *hikari no gai* (光の害), would preferred over *kougai*.
+
+
+[^1]: https://www.sciencedirect.com/science/article/abs/pii/S0911604413000547?via%3Dihub
+
+[^2]: Shibata, T., & Shibata, R. (1990). Akusento wa doo’ongo o donoteido benbetsu shiuruno ka?: Nihongo, eigo, chuugokugo no baai [How much can accent distinguish homophones?: cases of Japanese, English and Chinese]. Keiryoo Kokugo-gaku [Mathematical Linguistics], 17, 317–327.

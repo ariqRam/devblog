@@ -1,0 +1,3 @@
+/en / 301
+/en/posts /posts 301
+/en/posts/* /posts/:splat 301

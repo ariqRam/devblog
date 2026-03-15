@@ -1,0 +1,3 @@
+アリクと言います。
+
+「言語」が大好きです。言語モデルという技術も好きです。もし、同じ興味を持っていれば、言語の歴史を扱った[The Unfolding of Language](https://www.goodreads.com/book/show/262579.The_Unfolding_of_Language) や、言語モデルの基本となる [Speech and Language Processing](https://web.stanford.edu/~jurafsky/slp3/) を参考にしていただければと思います。また、日本人著者の[言語の本質](https://www.amazon.co.jp/%E8%A8%80%E8%AA%9E%E3%81%AE%E6%9C%AC%E8%B3%AA-%E3%81%93%E3%81%A8%E3%81%B0%E3%81%AF%E3%81%A9%E3%81%86%E7%94%9F%E3%81%BE%E3%82%8C%E3%80%81%E9%80%B2%E5%8C%96%E3%81%97%E3%81%9F%E3%81%8B-%E4%B8%AD%E5%85%AC%E6%96%B0%E6%9B%B8-2756-%E4%BB%8A%E4%BA%95-%E3%82%80%E3%81%A4%E3%81%BF/dp/4121027566)も、自然言語の特徴をよく解説しています。
