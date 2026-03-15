@@ -32,10 +32,14 @@ const getPostBodyTeaser = (post: ResolvedPost) => {
               </a>
             </h2>
             <p class="mt-1 text-sm text-(--muted)">
-              <time datetime={post.entry.data.date.toISOString()}>
-                {formatDate(post.entry.data.date, locale)}
-              </time>
-              <span aria-hidden="true"> · </span>
+              {post.entry.data.date && (
+                <>
+                  <time datetime={post.entry.data.date.toISOString()}>
+                    {formatDate(post.entry.data.date, locale)}
+                  </time>
+                  <span aria-hidden="true"> · </span>
+                </>
+              )}
               <span>
                 {post.readTimeMinutes} {messages[locale].readTime}
               </span>

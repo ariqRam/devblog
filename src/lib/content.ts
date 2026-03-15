@@ -59,7 +59,7 @@ export async function getPosts(lang: Locale): Promise<ResolvedPost[]> {
 
 	return entries
 		.map(resolvePost)
-		.sort((a, b) => b.entry.data.date.getTime() - a.entry.data.date.getTime());
+		.sort((a, b) => (b.entry.data.date?.getTime() ?? 0) - (a.entry.data.date?.getTime() ?? 0));
 }
 
 export async function getPostBySlug(lang: Locale, slug: string): Promise<ResolvedPost | undefined> {

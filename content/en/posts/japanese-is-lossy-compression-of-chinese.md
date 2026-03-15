@@ -98,14 +98,18 @@ The entropy is interpreted as the loss of information when a Mandarin *kango* is
   <img src="images/Pasted image 20260315193311.png" alt="English dictionary definition of match" loading="lazy" decoding="async" />
   <figcaption>Degree of uncertainty (entropy) of Japanese <i>onyomi</i> compared to its Chinese counterparts</figcaption>
 </figure>
+
 However, we can achieve a better representation by counting only *jōyō kanji*.
 <figure>
   <img src="images/Pasted image 20260315193539.png" alt="English dictionary definition of match" loading="lazy" decoding="async" />
   <figcaption>Degree of uncertainty (entropy) of Japanese <i>onyomi</i> compared to its Chinese counterparts (<i>jōyō</i> only)</figcaption>
 </figure>
-It can be further interpreted through *perplexity* with the following calculation:
+
+It can be further interpreted through _perplexity_ with the following calculation:
+
 $$Perplexity = 2^{H(X)}$$
-$H(X)$ is entropy. The perplexity of '*kou*' in the *jōyō kanji* calculation is **30.27**
+
+$H(X)$ is entropy. The perplexity of *'kou'* in the *jōyō kanji* calculation is **30.27**
 ## Conclusion and Interpretation
 
 The data confirms that the transition from Chinese to Japanese *on'yomi* is a textbook case of **high-loss information compression**. By forcing approximately 412 Mandarin syllables into a restricted Japanese subset of roughly 70 to 80 sounds, the language created a massive phonological bottleneck.
@@ -132,7 +136,7 @@ In all three languages, these words are used stably at rates of 40% or higher ac
 
 ### Final Thoughts
 
-Is the Kanji system "inefficient"? From a purely phonetic standpoint, yes. It requires years of study to master the 2,136 *jōyō kanji*. However, from an information theory perspective, Kanji is the **essential error-correction code** for the Japanese language. Without these visual IDs, the massive "lossy compression" of *on'yomi* would render formal communication nearly impossible. We don't use Kanji because it's easy; we use it because, in a language with so much phonological collision, we need a visual way to see the difference between 30 different versions of "Kou."
+Is the Kanji system "inefficient"? From a purely phonetic standpoint, yes. It requires years of study to master the 2,136 *jōyō kanji*. However, from an information theory perspective, Kanji is the **essential error-correction code** for the Japanese language. Without these visual IDs, the massive "lossy compression" of *onyomi* would render formal communication nearly impossible. We don't use Kanji because it's easy; we use it because, in a language with so much phonological collision, we need a visual way to see the difference between 30 different versions of "Kou."
 
 [^1]: [日本語・韓国語・ベトナム語における中国語からの借用語（漢語）の量的調査研究](https://repository.ninjal.ac.jp/record/2000520/files/papers2912.pdf)
 [^2]: 国立国語研究所『テレビ放送の語彙調査Ｉ』（平成7年，秀英出版）Kokuritsu Kokugo Kenkyuujo, "Terebi Hoosoo no Goi Choosa 1" (1995, Shuuei Publishing)
