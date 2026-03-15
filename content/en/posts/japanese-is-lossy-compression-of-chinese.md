@@ -72,14 +72,11 @@ Let's say that the sound '*kou*' has the following sound distribution in *pinyin
 - Total Kanji Count (N): $5 + 3 + 2 = 10$
 #### Step A: Calculate Probability ($P$)
 
-The probability $p$ is the "weight" of each Mandarin source within the _kou_ bucket.
+The probability $P$ is the "weight" of each Mandarin source within the _kou_ bucket.
 
 - $P(hong) = 5 / 10 = \mathbf{0.5}$
-    
 - $P(geng) = 3 / 10 = \mathbf{0.3}$
-    
 - $P(huang) = 2 / 10 = \mathbf{0.2}$
-    
 
 #### Step B: Calculate the "Surprise" ($P \times \log_2(P)$)
 
@@ -101,13 +98,12 @@ The entropy is interpreted as the loss of information when a Mandarin *kango* is
   <img src="images/Pasted image 20260315193311.png" alt="English dictionary definition of match" loading="lazy" decoding="async" />
   <figcaption>Degree of uncertainty (entropy) of Japanese <i>onyomi</i> compared to its Chinese counterparts</figcaption>
 </figure>
-However, we can achieve a less skewed result by counting only *jōyō kanji*.
+However, we can achieve a better representation by counting only *jōyō kanji*.
 <figure>
   <img src="images/Pasted image 20260315193539.png" alt="English dictionary definition of match" loading="lazy" decoding="async" />
   <figcaption>Degree of uncertainty (entropy) of Japanese <i>onyomi</i> compared to its Chinese counterparts (<i>jōyō</i> only)</figcaption>
 </figure>
 It can be further interpreted through *perplexity* with the following calculation:
-
 $$Perplexity = 2^{H(X)}$$
 $H(X)$ is entropy. The perplexity of '*kou*' in the *jōyō kanji* calculation is **30.27**
 ## Conclusion and Interpretation
@@ -128,16 +124,9 @@ This explains the dramatic shift in vocabulary distribution: while *kango* domin
 
 Japanese is not alone in this struggle. Research shows that this "Sino-word" payload is a defining characteristic of the entire "Kanji Culture Sphere". The proportion of Chinese-derived vocabulary is consistently high across the region[^1]:
 
-* 
-**Japanese:** 43–54% of the vocabulary.
-
-
-* 
-**Korean:** 47–56% of the vocabulary.
-
-
-* 
-**Vietnamese:** Approximately 70% of the vocabulary.
+* **Japanese:** 43–54% of the vocabulary.
+* **Korean:** 47–56% of the vocabulary.
+-  **Vietnamese:** Approximately 70% of the vocabulary.
 
 In all three languages, these words are used stably at rates of 40% or higher across dictionaries, newspapers, and magazines. However, because the phonetic "compression" was so severe, the writing system—the Kanji themselves—remains the essential anchor for the language. I have yet to research Korean and Vietnamese abandonment of the Chinese characters, so I can only vouch for Japanese for the time being.
 
