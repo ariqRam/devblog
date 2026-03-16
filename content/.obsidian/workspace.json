@@ -27,15 +27,16 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "en/posts/shortest-word-in-languages.md",
+                "file": "en/posts/abstraction-is-for-machines.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "shortest-word-in-languages"
+              "title": "abstraction-is-for-machines"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -92,7 +93,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 422.5
+    "width": 355.5
   },
   "right": {
     "id": "977ede6252b2b857",
@@ -197,13 +198,13 @@
       "bases:Create new base": false
     }
   },
-  "active": "6c1208b7701ac701",
+  "active": "fc6195c7d4e8346c",
   "lastOpenFiles": [
+    "en/posts/homophones.md",
+    "en/posts/japanese-pitch-accent.md",
+    "en/posts/japanese-is-lossy-compression-of-chinese.md",
     "en/posts/shortest-word-in-languages.md",
     "en/posts/abstraction-is-for-machines.md",
-    "en/posts/homophones.md",
-    "en/posts/japanese-is-lossy-compression-of-chinese.md",
-    "en/posts/japanese-pitch-accent.md",
     "en/posts/images/Pasted image 20260315193539.png",
     "id/posts/images/Pasted image 20260315193539.png",
     "ja/posts/images/Pasted image 20260315193539.png",

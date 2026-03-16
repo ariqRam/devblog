@@ -7,7 +7,7 @@ My fascination of languages started when I was learning my fourth language, Japa
 ## The Kanji Should Have not Existed
 It's a controversial take, considering there are over 1 billion people whose native language uses _kanji_ (*hanzi*) or its derivatives. As a non-native speaker, however, I always find myself fascinated of how seemingly inefficient the system is. It has tens of thousands of characters, which makes memorization a bottleneck of learning the language.
 
-The truth is, the _kanji_ used in day-to-day life does not consist of >10,000 characters. However, in historical, law, or medical writing, the number could be closer to 10,000. In order to formalize which of the 10,000 characters one needs to study in order to learn the language, the government made a list called _jōyō kanji_ (常用漢字). The _jōyō kanji_ count is _only_ 2,136 characters, but it’s still 2110 more characters than English.
+The truth is, the _kanji_ used in day-to-day life does not consist of >10,000 characters. However, in historical, law, or medical writing, the number could be closer to 10,000. In order to formalize which of the 10,000 characters one needs to study in order to learn the language, the government made a list called _jōyō kanji_ (常用漢字). The _jōyō kanji_ count is _only_ 2,136 characters, but it’s still 2,110 more characters than English.
 
 The English alphabet comprises of 26 characters and all children of the age of 6 (or under) know every character. Do Japanese children know every _jōyō kanji_ by 6? Nuh uh. The average Japanese student is expected to learn all 2,136 characters of _jōyō kanji_ by 9th grade, around the age of 15. This means that a lot of work has to be poured into literacy education in Japan. For me, it meant that this "literacy education" was to be cramped into a year of Japanese language school.
 <figure>
@@ -37,7 +37,7 @@ Despite being semantically similar, *onyomi* words are more typically used in fo
 ### Assumptions
 When evaluating how sounds are converted from Chinese to _onyomi_, we shall see how many sound each language has. For example, English might seem like it has 26 sounds, but that is not correct. English has 26 *characters*, but each character can sound differently depending on the words. 
 
-> Each letter "a" in the word "Australia" has a different sound. - The first **A**: /ɒ/ (as in "off" in some accents). The second **a**: /eɪ/ (as in "cake"). The third **a**: /ə/ (the "schwa" or neutral vowel). English allows 15,000+ possible syllables. It is a language that loosely accepts foreign sounds unlike Mandarin or Japanese.
+> Each letter "a" in the word "Australia" has a different sound. - The first **A**: /ɒ/ (as in "off" in some accents). The second **a**: /eɪ/ (as in "cake"). The third **a**: /ə/ (the "schwa" or neutral vowel). English allows 15,000+ possible syllables[^4]. It is a language that loosely accepts foreign sounds unlike Mandarin or Japanese.
 
 The assumption here is that Mandarin was directly converted into _onyomi_. This assumption is wrong, as other Chinese languages, such as Hokkien, have more words closer to _onyomi_ than Mandarin. However, for the sake of simplicity, Mandarin is assumed.
 
@@ -141,3 +141,4 @@ Is the Kanji system "inefficient"? From a purely phonetic standpoint, yes. It re
 [^1]: [日本語・韓国語・ベトナム語における中国語からの借用語（漢語）の量的調査研究](https://repository.ninjal.ac.jp/record/2000520/files/papers2912.pdf)
 [^2]: 国立国語研究所『テレビ放送の語彙調査Ｉ』（平成7年，秀英出版）Kokuritsu Kokugo Kenkyuujo, "Terebi Hoosoo no Goi Choosa 1" (1995, Shuuei Publishing)
 [^3]: The word "approximately" is chosen here because in practice, there are more subtle differences when pronouncing each of the *kana*.
+[^4]: I haven't found the original literature, but a quick search gives this result from researcher [Chris Barker (via WayBackMachine)](https://web.archive.org/web/20160822211027/http://semarch.linguistics.fas.nyu.edu/barker/Syllables/index.txt) and from [some Reddit user](https://docs.google.com/document/d/1igluTEKaLTOsY7v9GMPqBs5Rm3gcw4UbkIXzJk2jYbk/edit?tab=t.0).
