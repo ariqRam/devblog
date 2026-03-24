@@ -4,3 +4,4 @@ dist
 .astro
 .DS_Store
 pnpm-lock.yaml.bak
+.obsidian
