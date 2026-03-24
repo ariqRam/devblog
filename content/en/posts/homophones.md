@@ -1,6 +1,7 @@
 ---
 title: Homophones
 date: 2025-12-12
+draft: false
 ---
 A homophone is a word that is pronounced the same as another word but differs in meaning or in spelling.
 
